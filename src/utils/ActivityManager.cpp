@@ -5,7 +5,9 @@
 
 #include "ActivityManager.h"
 
+#ifndef UNIT_TEST
 #include "Log.h"
+#endif
 
 
 void ActivityManager::setProductionPower(int32_t power)
