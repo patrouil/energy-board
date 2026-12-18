@@ -5,7 +5,9 @@
 
 #include "WarningManager.h"
 
+#ifndef UNIT_TEST
 #include "Log.h"
+#endif
 
 
 void WarningManager::setPower(int32_t homeConsuption, int32_t lowRatePower)
